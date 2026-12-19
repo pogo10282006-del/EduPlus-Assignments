@@ -1,39 +1,26 @@
-# Python Practice and Assignments
+# EduPlus Assignments
 
-This repository contains my Python programming assignments and practice programs.
+Collection of programming and database assignments completed during EduPlus training.
 
-## Topics Covered
+## Course Modules
 
-1. Operators
-2. Conditional Statements
-3. Loops
-4. Strings
-5. List
-6. Tuple
-7. Set
-8. Dictionary
-9. User Defined Functions
-10. Variable Scope (LEGB Rule)
-11. Iterator, Closure, Generator and Decorator
-12. File Formats
-13. Object-Oriented Programming (OOPS)
+### 1. [Python Assignments](./Python)
+- 13 assignment files
+- 380 practice questions
+- Python programming and problem solving
 
-## Practice Summary
-
-- 13 Python assignment files
-- 320 classroom assignment solutions
-- 60 additional practice solutions
-- 380 total practice programs
+### 2. [SQL Assignments](./SQL)
+- MySQL practice questions
+- Database management
+- SQL queries and assignments
 
 ## Tools Used
 
 - Python
+- MySQL Workbench
 - Visual Studio Code
-- Git
-- GitHub
+- Git and GitHub
 
 ## Author
 
-Ganesh Kantilal Panhalkar
-
-Computer Engineering Student
+Ganesh Panhalkar
