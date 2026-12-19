@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+copy.txt
+data.bin
+languages.txt
+marks.csv
+sample.txt
+student.json
+students.csv
